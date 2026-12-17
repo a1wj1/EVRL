@@ -1,0 +1,24 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Generated training outputs
+/save/
+/runs/
+/wandb/
+/swanlog/
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

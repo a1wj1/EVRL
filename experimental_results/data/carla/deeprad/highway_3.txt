@@ -1,0 +1,10 @@
+208.58706900000001,246.469807,success: I have reached the episode horizon.
+216.453113,253.99296699999999,success: I have reached the episode horizon.
+133.833124,158.285825,off_road
+198.409066,237.14999499999999,success: I have reached the episode horizon.
+-0.34679900000000002,6.0000000000000002e-06,unknown
+213.40946500000001,250.21244799999999,success: I have reached the episode horizon.
+198.47151299999999,237.71391700000001,success: I have reached the episode horizon.
+135.900513,160.352672,off_road
+205.080208,242.46737400000001,success: I have reached the episode horizon.
+135.41856999999999,158.12583900000001,off_road

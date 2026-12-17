@@ -1,0 +1,10 @@
+378.4952409589379,394.7991926932568,off_road
+377.41154775419267,394.02875797210237,success: I have reached the episode horizon.
+387.67468263668957,405.1014026874664,success: I have reached the episode horizon.
+388.6455821240078,406.8565894136113,success: I have reached the episode horizon.
+375.4109261402469,392.05614156030737,success: I have reached the episode horizon.
+383.30992726429656,400.2582934502209,success: I have reached the episode horizon.
+313.1081771612345,322.42088876026725,off_road
+371.2063522608266,387.13801864615493,success: I have reached the episode horizon.
+363.0302318568376,379.2089304834602,success: I have reached the episode horizon.
+378.95435844438657,395.71854429883336,success: I have reached the episode horizon.

@@ -1,0 +1,10 @@
+244.461499,270.008166,success: I have reached the episode horizon.
+197.784759,206.995115,off_road
+199.937696,210.816322,off_road
+170.819678,183.217672,success: I have reached the episode horizon.
+200.286880,210.369356,off_road
+195.889881,206.186145,off_road
+49.815104,69.469730,off_road
+199.638837,207.184085,off_road
+198.472257,208.082452,off_road
+41.142863,52.834162,off_road

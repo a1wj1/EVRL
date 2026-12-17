@@ -1,0 +1,10 @@
+192.497748,204.800551,off_road
+63.938050,89.179575,too many collisions.
+-0.319266,0.000006,unknown
+17.037256,31.830314,too many collisions.
+202.931201,213.065544,off_road
+23.239821,33.684001,too many collisions.
+66.438392,77.467585,off_road
+13.738607,25.681031,too many collisions.
+12.324847,18.584877,too many collisions.
+40.153286,68.077677,off_road

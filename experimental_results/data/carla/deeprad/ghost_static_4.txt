@@ -1,0 +1,10 @@
+52.023798,52.074484,too many collisions.
+52.073269,52.130057,too many collisions.
+51.956079,52.01461,too many collisions.
+51.55306,51.609412,too many collisions.
+51.856449,51.907135,too many collisions.
+51.748088,51.798774,too many collisions.
+51.881937,51.932624,too many collisions.
+51.965143,52.021931,too many collisions.
+51.677526,51.733879,too many collisions.
+51.59777,51.648456,too many collisions.

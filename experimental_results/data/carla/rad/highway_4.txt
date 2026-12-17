@@ -1,0 +1,10 @@
+166.753971,181.337938,success: I have reached the episode horizon.
+192.514294,205.181237,off_road
+202.872838,210.697422,off_road
+199.724308,207.624068,off_road
+145.386914,160.860336,success: I have reached the episode horizon.
+91.729700,100.408420,off_road
+192.271241,201.845306,off_road
+161.257905,182.068057,success: I have reached the episode horizon.
+192.392516,206.327199,off_road
+61.095193,69.756634,too many collisions.

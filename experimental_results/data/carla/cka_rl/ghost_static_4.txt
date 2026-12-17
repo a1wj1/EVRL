@@ -1,0 +1,10 @@
+149.84772829147556,156.57778887560661,success: I have reached the episode horizon.
+148.95752717718113,155.89350761524958,success: I have reached the episode horizon.
+142.85139466979277,150.07287529025083,success: I have reached the episode horizon.
+146.5936383910572,152.73871125448801,success: I have reached the episode horizon.
+77.890797824813291,79.566018543495559,too many lane_invasion.
+145.37361814447169,152.70161206202891,success: I have reached the episode horizon.
+110.5978265623089,117.34560760919778,too many lane_invasion.
+132.63546651657248,139.60598673968036,success: I have reached the episode horizon.
+135.7537774249638,141.70810994316557,success: I have reached the episode horizon.
+141.42729760837031,148.9686762115326,success: I have reached the episode horizon.

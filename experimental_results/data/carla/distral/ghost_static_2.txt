@@ -1,0 +1,10 @@
+87.702633598093627,91.147083766443771,success: I have reached the episode horizon.
+97.481230359916637,100.95670206233525,success: I have reached the episode horizon.
+115.72495737387597,121.59476941877301,speed too small.
+87.016987156290313,90.419057023031627,success: I have reached the episode horizon.
+86.910920109338264,90.502799916722921,success: I have reached the episode horizon.
+113.95089352776566,117.80603729068378,too many lane_invasion.
+90.724648418076299,94.458555795363878,success: I have reached the episode horizon.
+87.090562465920172,90.730344245022366,success: I have reached the episode horizon.
+94.083661077791561,97.371761466645893,success: I have reached the episode horizon.
+90.970603741310555,94.804809598938704,success: I have reached the episode horizon.

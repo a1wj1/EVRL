@@ -1,0 +1,10 @@
+76.622727,76.722631,too many lane_invasion.
+76.418346,76.519701,too many lane_invasion.
+76.483699,76.583603,too many lane_invasion.
+75.088353,75.189707,too many lane_invasion.
+75.640954,75.740727,too many lane_invasion.
+76.748993,76.850611,too many lane_invasion.
+76.744307,76.844212,too many lane_invasion.
+76.621167,76.721072,too many lane_invasion.
+76.784427,76.884331,too many lane_invasion.
+76.715766,76.815671,too many lane_invasion.

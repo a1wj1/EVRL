@@ -1,0 +1,10 @@
+187.05323543152858,210.131623871498,success: I have reached the episode horizon.
+199.6058035018986,221.41738785289468,success: I have reached the episode horizon.
+191.54527215095553,202.373188917868,off_road
+194.16644722080773,217.6972445779912,success: I have reached the episode horizon.
+192.70246490930606,214.9629468561664,success: I have reached the episode horizon.
+200.80792942359375,227.5680313245658,success: I have reached the episode horizon.
+0.5744708518864606,2.544747238176699,too many collisions.
+197.09746060345844,223.0160958625216,success: I have reached the episode horizon.
+192.11905722794756,215.4372204637959,success: I have reached the episode horizon.
+195.2653995951141,217.17395897050218,success: I have reached the episode horizon.
